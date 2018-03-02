@@ -1,3 +1,8 @@
+## Sommaire
+* [Partenaires](https://github.com/orleans-tech/orleans-tech.com/wiki/Partenaires)
+* [Talks](https://github.com/orleans-tech/orleans-tech.com/wiki/Talks)
+
+***
 ## Backlog talks
 * **Chaos Engineering** par **Benjamin Gakic**:  
   Contacté par Stan
