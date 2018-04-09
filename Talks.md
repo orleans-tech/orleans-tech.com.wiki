@@ -1,11 +1,13 @@
 # 2018
 
-* Avril
-  - **Machine learning with Azure**, par **Thierry Buisson**
-  - **To be defined
-* Mars
+* Mai
   - **Mesure de la pollution atmosphérique**, par **Anne-Claire Chenus**
   - **To be defined
+* Avril
+  - **Machine learning with Azure**, par **Thierry Buisson**
+  - **To be defined**
+* Mars
+  - **Nothing**
 * [Février](https://www.meetup.com/Orleans-Tech-Talks/events/247798468/)
   - **L'accessibilité web**, par **David Casson**
   - **Etre CTO dans d'EdTech**, par **Nicolas Brondin**
