@@ -13,6 +13,8 @@ Rendez-vous le [DATE] pour notre [NUM]ème meetup, nous aborderons les sujets su
 • "[TITRE #1]", par [PRENOM NOM] ([TWITTER | URL])
 • "[TITRE #2]", par [PRENOM NOM] ([TWITTER | URL])
 
+Merci à [SOCIETE] ([URL]) de sponsoriser ce meetup et de nous offrir le repas à la fin des talks !
+OU
 Comme d'habitude, des pizzas et boissons seront offertes à la fin du meetup pour que l'on puisse échanger tous ensemble.
 
 • Début: 19h30 le [DATE]
