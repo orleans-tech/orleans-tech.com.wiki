@@ -1,2 +1,2 @@
 Voici les templates de communications:
-* Meetup - Annonce
+* [Meetup - Annonce](https://github.com/orleans-tech/orleans-tech.com/wiki/Template-Meetup---Annonce)
