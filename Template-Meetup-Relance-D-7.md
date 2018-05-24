@@ -27,7 +27,7 @@ Nous serons là pour vous accueillir ! A bientôt ;)
 
 ---------------------------------
 
-Nous remercions particulièrement nos partenaires annuels : ACENSI (https://www.acensi.fr/), Apside (http://www.apside.com/), IT&M (http://it-m.fr/) et Sendinblue (https://fr.sendinblue.com) !
+Nous remercions particulièrement nos partenaires annuels : ACENSI (https://www.acensi.fr/), Apside (http://www.apside.com/), IT&M (http://it-m.fr/), Sendinblue (https://fr.sendinblue.com) et Néo-Soft (https://www.neo-soft.fr) !
 
 ---------------------------------
 
